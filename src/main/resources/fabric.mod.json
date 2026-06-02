@@ -1,7 +1,7 @@
 {
 	"schemaVersion": 1,
 	"id": "betterbread",
-	"version": "0.2",
+	"version": "0.3",
 	"name": "BetterBread",
 	"description": "Makes bread better then the normal bread.",
 	"authors": [

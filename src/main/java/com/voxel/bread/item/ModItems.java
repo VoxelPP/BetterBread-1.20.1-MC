@@ -14,9 +14,11 @@ import net.minecraft.world.food.FoodProperties;
 public class ModItems {
 
     public static final Item BREAD = registerItem("bread", new Item(new FabricItemSettings().food(new FoodProperties.Builder().nutrition(6).saturationMod(0.7F).build())));
+    public static final Item TOAST = registerItem("toast", new Item(new FabricItemSettings().food(new FoodProperties.Builder().nutrition(7).saturationMod(0.9F).build())));
 
     private static void addItemsToFood_And_DrinksItemGroup(FabricItemGroupEntries entries) {
         entries.accept(BREAD);
+        entries.accept(TOAST);
     }
 
     private static Item registerItem(String name, Item item) {
