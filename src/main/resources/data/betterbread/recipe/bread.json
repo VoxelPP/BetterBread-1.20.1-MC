@@ -1,13 +1,12 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "category": "building",
   "ingredients": [
     {
       "item": "minecraft:wheat"
     }
   ],
   "result": {
-    "count": 1,
-    "id": "betterbread:bread"
+    "item": "betterbread:bread",
+    "count": 1
   }
 }

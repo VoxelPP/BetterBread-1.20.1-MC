@@ -1,18 +1,17 @@
 {
-  "type": "minecraft:crafting_shapeed",
-  "category": "misc",
-  "key": {
-    "#": {
-      "item": "betterbread:bread"
-    }
-  },
+  "type": "minecraft:crafting_shaped",
   "pattern": [
     "###",
     "###",
     "###"
   ],
+  "key": {
+    "#": {
+      "item": "betterbread:bread"
+    }
+  },
   "result": {
-    "count": 1,
-    "id": "betterbread:bread_block"
+    "item": "betterbread:bread_block",
+    "count": 1
   }
 }
