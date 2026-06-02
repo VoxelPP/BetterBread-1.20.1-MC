@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "betterbread",
+	"version": "1.0",
+	"name": "BetterBread",
+	"description": "Makes bread better then the normal bread.",
+	"authors": [
+		"Voxel"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/betterbread/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.voxel.bread.BetterBread"
+		],
+		"fabric-datagen": [
+			"com.voxel.bread.BetterBreadDataGenerator"
+		],
+		"client": [
+			"com.voxel.bread.BetterBreadClient"
+		]
+	},
+	"mixins": [
+		"betterbread.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}
