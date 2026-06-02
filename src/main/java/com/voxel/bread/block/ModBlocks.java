@@ -20,6 +20,7 @@ public class ModBlocks {
             new Block(FabricBlockSettings.copyOf(Blocks.IRON_BLOCK).sounds(SoundType.GRASS).strength(2F,2F)));
 
 
+
     private static Item registerBlockItem(String name, Block block) {
         return Registry.register(
                 BuiltInRegistries.ITEM,
