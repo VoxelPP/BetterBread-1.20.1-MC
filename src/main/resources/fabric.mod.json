@@ -1,7 +1,7 @@
 {
 	"schemaVersion": 1,
 	"id": "betterbread",
-	"version": "1.0",
+	"version": "0.2",
 	"name": "BetterBread",
 	"description": "Makes bread better then the normal bread.",
 	"authors": [
@@ -9,7 +9,7 @@
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"sources": "https://github.com/VoxelPP/BetterBread-1.20.1-MC"
 	},
 	"license": "CC0-1.0",
 	"icon": "assets/betterbread/icon.png",
