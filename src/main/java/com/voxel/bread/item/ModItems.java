@@ -1,7 +1,6 @@
 package com.voxel.bread.item;
 
 import com.voxel.bread.BetterBread;
-import net.fabricmc.fabric.api.item.v1.FabricItemSettings;
 import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroupEntries;
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.minecraft.core.Registry;
@@ -13,8 +12,8 @@ import net.minecraft.world.food.FoodProperties;
 
 public class ModItems {
 
-    public static final Item BREAD = registerItem("bread", new Item(new FabricItemSettings().food(new FoodProperties.Builder().nutrition(6).saturationMod(0.7F).build())));
-    public static final Item TOAST = registerItem("toast", new Item(new FabricItemSettings().food(new FoodProperties.Builder().nutrition(7).saturationMod(0.9F).build())));
+    public static final Item BREAD = registerItem("bread", new Item(new Item.Properties().food(new FoodProperties.Builder().nutrition(6).saturationModifier(0.7F).build())));
+    public static final Item TOAST = registerItem("toast", new Item(new Item.Properties().food(new FoodProperties.Builder().nutrition(7).saturationModifier(0.9F).build())));
 
     private static void addItemsToFood_And_DrinksItemGroup(FabricItemGroupEntries entries) {
         entries.accept(BREAD);
@@ -24,7 +23,7 @@ public class ModItems {
     private static Item registerItem(String name, Item item) {
         return Registry.register(
                 BuiltInRegistries.ITEM,
-                new ResourceLocation(BetterBread.MOD_ID, name),
+                ResourceLocation.fromNamespaceAndPath(BetterBread.MOD_ID, name),
                 item
         );
     }
